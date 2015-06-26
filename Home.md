@@ -14,7 +14,7 @@ python xAODAnaHelpers/scripts/checkoutASGtags.py 2.3.14
 
 ## Cuts
 Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV
-> 0 jets with pT > 20 GeV
+At least 1 jet with pT > 20 GeV
 pT[ll] > 20 GeV
 |m[ll]-90 GeV| < 15 GeV
 
