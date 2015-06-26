@@ -1,0 +1,24 @@
+#Introduction
+Collaboration within Chicago: di-bjet exotics and VH(bb)!
+
+## Quick Start Guide
+See Readme.md
+
+```
+setupATLAS
+rcSetup Base,2.3.14
+git clone https://github.com/UCATLAS/xAODAnaHelpers
+git clone https://github.com/UCATLAS/ZJetBalance
+python xAODAnaHelpers/scripts/checkoutASGtags.py 2.3.14
+```
+
+## Cuts
+Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV
+> 0 jets with pT > 20 GeV
+pT[ll] > 20 GeV
+|m[ll]-90 GeV| < 15 GeV
+
+## test files
+data15_13TeV.00267638.physics_Main.merge.AOD.r6818_p2358
+data15_13TeV.00267639.physics_Main.merge.AOD.r6818_p2358
+mc15_13TeV.361107.PowhegPythia8EvtGen_AZNLOCTEQ6L1_Zmumu.DxAOD.SUSY5.e3601_s2576_s2132_r6630_r6264
