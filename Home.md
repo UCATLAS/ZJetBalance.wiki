@@ -1,5 +1,6 @@
 #Introduction
 Collaboration within Chicago: di-bjet exotics and VH(bb)!
+A first look from Yasu: https://okumura.web.cern.ch/okumura/tmp/Zjets_output.pdf
 
 ## Quick Start Guide
 See Readme.md
@@ -17,6 +18,8 @@ Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV
 At least 1 jet with pT > 20 GeV  
 pT[ll] > 20 GeV  
 |m[ll]-90 GeV| < 15 GeV  
+
+
 
 
 ## test files
