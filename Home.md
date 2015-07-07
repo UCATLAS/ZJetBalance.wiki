@@ -16,9 +16,9 @@ rc compile
 ```
 
 ## Cuts
-Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV  
-1-2 jets with pT > 20 GeV eta<3.2 (JVT cut applied at 0.64)
-|m[Z]-90 GeV| < 35 GeV  
+Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV     
+1-2 jets with pT > 20 GeV eta<3.2 (JVT cut applied at 0.64)    
+|m[Z]-90 GeV| < 35 GeV     
 
 
 
