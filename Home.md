@@ -26,4 +26,4 @@ Exactly 2 tight muons with pT > 20 GeV, |\eta| < 2.4, pTcone 20 < 1.8 GeV
 ## test files
 data15_13TeV.00267638.physics_Main.merge.AOD.r6818_p2358
 data15_13TeV.00267639.physics_Main.merge.AOD.r6818_p2358
-mc15_13TeV.361107.PowhegPythia8EvtGen_AZNLOCTEQ6L1_Zmumu.DxAOD.SUSY5.e3601_s2576_s2132_r6630_r6264
+mc15_13TeV.361107.PowhegPythia8EvtGen_AZNLOCTEQ6L1_Zmumu.merge.DAOD_SUSY5.e3601_s2576_s2132_r6633_r6264_p2370/
